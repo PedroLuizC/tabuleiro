@@ -1,0 +1,256 @@
+[
+  {
+    "id": "SANG-C-01",
+    "name": "Baruf, O Conquistador",
+    "type": "Campeão",
+    "clan": "Sangriatus",
+    "tier": 4,
+    "stats": { "hp": 18, "mana": 8, "int": 10, "pod": 22, "def": 19, "agi": 13 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      {
+        "name": "Senhor da Guerra",
+        "type": "Passiva",
+        "description": "Sua mente militar é brilhante. O jogador tem o direito de utilizar +1 Tática de Guerrilha adicional na mesma rodada sem sofrer penalidade."
+      }
+    ]
+  },
+  {
+    "id": "SANG-C-02",
+    "name": "Constantino, O Barão",
+    "type": "Campeão",
+    "clan": "Sangriatus",
+    "tier": 4,
+    "stats": { "hp": 17, "mana": 15, "int": 18, "pod": 16, "def": 16, "agi": 17 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      {
+        "name": "Para Aqueles que Vêm Depois",
+        "type": "Ativa",
+        "description": "Se um aliado morrer na mesma Região, ganha +1 de Inspiração (Máx: 6). Se perder o turno voluntariamente, repassa a Inspiração para as Uniões aliadas na Região."
+      }
+    ]
+  },
+  {
+    "id": "SANG-C-03",
+    "name": "Helena, A Guardiã",
+    "type": "Campeão",
+    "clan": "Sangriatus",
+    "tier": 4,
+    "stats": { "hp": 20, "mana": 19, "int": 16, "pod": 12, "def": 0, "agi": 12 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      {
+        "name": "Símbolo da Nação",
+        "type": "Ativa",
+        "description": "Perde o turno de movimento. Para cada turno imóvel, ganha +2 de DEF (Máx 10). Aliados na Região ganham bônus progressivos de acordo com os turnos imóveis dela (Ignorar Terreno, Efeito de Base, Resistência de Helena)."
+      }
+    ]
+  },
+  {
+    "id": "SANG-U-01",
+    "name": "Camponês (Coletor)",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 1,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 5, "mana": 1, "int": 2, "pod": 4, "def": 5, "agi": 2 },
+    "attackType": "Nenhum",
+    "abilities":[
+      { "name": "Extração", "type": "Base", "description": "Produzem Esforço ao serem exaustos." },
+      { "name": "Plantação Planejada", "type": "União", "description": "A unidade pode extrair na rodada de escassez." }
+    ]
+  },
+  {
+    "id": "SANG-U-02",
+    "name": "Guerreiro",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 1,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 4, "mana": 1, "int": 2, "pod": 6, "def": 4, "agi": 2 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Disciplinado", "type": "Base", "description": "Perde o Mov. Escolha 1 atributo de Arte Marcial para ignorar exigência." },
+      { "name": "Coordenação", "type": "União", "description": "Ao sofrerem uma Tática de Guerrilha, recuperam a Ação de Ataque." }
+    ]
+  },
+  {
+    "id": "SANG-U-03",
+    "name": "Arqueiro",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 1,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 4, "mana": 3, "int": 4, "pod": 3, "def": 4, "agi": 3 },
+    "attackType": "Distância",
+    "abilities":[
+      { "name": "Mira Precisa", "type": "Base", "description": "Perde o Movimento. Ganha Vantagem I no ataque." },
+      { "name": "Saraivada", "type": "União", "description": "Sempre que acertar o alvo, ganha +1 Ação de Ataque extra." }
+    ]
+  },
+  {
+    "id": "SANG-U-04",
+    "name": "Paramédicos",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 2,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 5, "mana": 12, "int": 10, "pod": 4, "def": 4, "agi": 7 },
+    "attackType": "Nenhum",
+    "abilities":[
+      { "name": "Primeiros Socorros", "type": "Base", "description": "Cura 1 efeito negativo de uma unidade adjacente." },
+      { "name": "Tratamento Rápido", "type": "União", "description": "Unidades adjacentes recuperam 2 pontos de Vida." }
+    ]
+  },
+  {
+    "id": "SANG-U-05",
+    "name": "Assassinos",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 2,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 6, "mana": 5, "int": 7, "pod": 6, "def": 6, "agi": 12 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Ataque Furtivo", "type": "Base", "description": "A unidade possui invisibilidade." },
+      { "name": "Morte Rápida", "type": "União", "description": "Recupera a Ação se o ataque matar o alvo." }
+    ]
+  },
+  {
+    "id": "SANG-U-06",
+    "name": "Marechal",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 2,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 3, "mana": 6, "int": 12, "pod": 2, "def": 5, "agi": 10 },
+    "attackType": "Nenhum",
+    "abilities":[
+      { "name": "Logística Militar", "type": "Base", "description": "Perde a Ação. Unidades adjacentes ganham uma ação de ataque extra." },
+      { "name": "Estrategista", "type": "União", "description": "Se sofrer Tática de Guerrilha, aliados adjacentes podem usar o INT desta unidade como bônus." }
+    ]
+  },
+  {
+    "id": "SANG-U-07",
+    "name": "Herói",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 3,
+    "isUnion": false,
+    "stats": { "hp": 10, "mana": 11, "int": 14, "pod": 9, "def": 11, "agi": 12 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Como nas Lendas", "type": "Base", "description": "Pode usar Artefatos no mapa e a primeira ativação do Artefato não o destrói." }
+    ]
+  },
+  {
+    "id": "SANG-U-08",
+    "name": "Guarda Real",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 3,
+    "isUnion": false,
+    "stats": { "hp": 18, "mana": 6, "int": 7, "pod": 13, "def": 16, "agi": 5 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Juramento de Proteção", "type": "Base", "description": "Sofre o dano no lugar do Campeão adjacente. Se o Campeão atacar, ela ataca junto sem gastar ação." }
+    ]
+  },
+  {
+    "id": "SANG-U-09",
+    "name": "Soldado Carmesim",
+    "type": "Unidade",
+    "clan": "Sangriatus",
+    "tier": 3,
+    "isUnion": false,
+    "stats": { "hp": 13, "mana": 11, "int": 10, "pod": 14, "def": 12, "agi": 9 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Artes Secretas", "type": "Base", "description": "Pode utilizar uma Arte Marcial sem gastar a sua Ação Padrão (Ação Livre)." }
+    ]
+  },
+  {
+    "id": "SANG-B-01",
+    "name": "A Base (Quartel General)",
+    "type": "Construção",
+    "clan": "Sangriatus",
+    "costText": "Passivo",
+    "stats": { "hp": 50, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Coração do Exército", "type": "Passiva", "description": "Concede Ignorar Terreno e -4 de Redução de Dano Absoluta para todas as unidades vinculadas ao núcleo." }
+    ]
+  },
+  {
+    "id": "SANG-B-02",
+    "name": "Centro de Treinamento",
+    "type": "Construção",
+    "clan": "Sangriatus",
+    "costText": "Passivo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Disciplina", "type": "Passiva", "description": "Reduz em -2 pontos o atributo necessário para que suas unidades consigam realizar Artes Marciais." }
+    ]
+  },
+  {
+    "id": "SANG-B-03",
+    "name": "Centro de Comando",
+    "type": "Construção",
+    "clan": "Sangriatus",
+    "costText": "Ativo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Controle Tático", "type": "Ativa", "description": "O comandante pode executar +1 Tática de Guerrilha extra por rodada." }
+    ]
+  },
+  {
+    "id": "SANG-B-04",
+    "name": "Estábulo",
+    "type": "Construção",
+    "clan": "Sangriatus",
+    "costText": "Gasto de Extração",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Montarias", "type": "Ativa", "description": "Ao gastar extração: I - Unidades recebem 1 turno adicional de movimento. OU II - Uma unidade ignora terreno por 1 rodada." }
+    ]
+  },
+  {
+    "id": "SANG-B-05",
+    "name": "Hall dos Heróis",
+    "type": "Construção",
+    "clan": "Sangriatus",
+    "costText": "Ativo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Imortalidade", "type": "Ativa", "description": "Ao gastar extração pode: I - Evitar morte de unidade Tier I. II - Evitar morte de União. III - Evitar morte de Campeão." }
+    ]
+  },
+  {
+    "id": "SANG-B-06",
+    "name": "Ferreiro",
+    "type": "Construção",
+    "clan": "Sangriatus",
+    "costText": "Passivo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Aço Temperado", "type": "Passiva", "description": "Aumenta em +2 pontos a Força (POD) e a Resistência (DEF) de todas as suas unidades." }
+    ]
+  },
+  {
+    "id": "SANG-B-07",
+    "name": "Totem dos Antigos",
+    "type": "Construção",
+    "clan": "Sangriatus",
+    "costText": "Ativo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Proteção Ancestral", "type": "Ativa", "description": "Ao gastar extração: I - 3 unidades ignoram Evento. II - 6 unidades ignoram Evento. III - Todas ignoram Evento." }
+    ]
+  }
+]

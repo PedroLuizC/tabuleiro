@@ -1,0 +1,288 @@
+[
+    {
+    "id": "ILUM-C-01",
+    "name": "Herbert, O Rei Sábio",
+    "type": "Campeão",
+    "clan": "Iluminados",
+    "tier": 4,
+    "stats": { "hp": 20, "mana": 17, "int": 17, "pod": 17, "def": 11, "agi": 6 },
+    "attackType": "Mágico",
+    "abilities":[
+      {
+        "name": "Sabedoria Milenar",
+        "type": "Passiva",
+        "description": "A primeira Magia lançada no turno dele é uma [Ação Livre]. Se utilizar a [Sobrecarga] dessa magia, o custo extra sofre -2 de Mana."
+      }
+    ]
+  },
+  {
+    "id": "ILUM-C-02",
+    "name": "Kaelil, O Maestro Harmônico",
+    "type": "Campeão",
+    "clan": "Iluminados",
+    "tier": 4,
+    "stats": { "hp": 16, "mana": 18, "int": 17, "pod": 15, "def": 17, "agi": 13 },
+    "attackType": "Mágico",
+    "abilities":[
+      {
+        "name": "Manipulação Arcana",
+        "type": "Ativa",
+        "description": "Pode fundir duas magias de grimório diferentes na mesma Fase de Ação. O custo total passa a ser o Custo de Mana da magia mais cara + 2 Pontos de Mana."
+      }
+    ]
+  },
+  {
+    "id": "ILUM-C-03",
+    "name": "Kainel, 1ª Maga de Batalha",
+    "type": "Campeão",
+    "clan": "Iluminados",
+    "tier": 4,
+    "stats": { "hp": 18, "mana": 15, "int": 15, "pod": 14, "def": 11, "agi": 10 },
+    "attackType": "Mágico",
+    "abilities":[
+      {
+        "name": "Pacto de Mana",
+        "type": "Passiva",
+        "description": "No início do turno, ganha +1 de Mana Provisória para CADA inimigo na Região. Ganha +1 de INT provisório para CADA aliado na Região."
+      }
+    ]
+  },
+  {
+    "id": "ILUM-C-04",
+    "name": "Harold, O Dobrador",
+    "type": "Campeão",
+    "clan": "Iluminados",
+    "tier": 4,
+    "stats": { "hp": 10, "mana": 22, "int": 20, "pod": 8, "def": 11, "agi": 15 },
+    "attackType": "Mágico",
+    "abilities":[
+      {
+        "name": "Dobramento Espacial",
+        "type": "Ativa",
+        "description": "Pode abdicar da Fase de Movimento e reduzir DEF a 0. A magia que conjurar substituirá seu alcance original para abranger um raio igual ao seu INT."
+      }
+    ]
+  },
+  {
+    "id": "ILUM-C-05",
+    "name": "Aeron, O Mestre Alquimista",
+    "type": "Campeão",
+    "clan": "Iluminados",
+    "tier": 4,
+    "stats": { "hp": 17, "mana": 15, "int": 18, "pod": 16, "def": 16, "agi": 17 },
+    "attackType": "Mágico",
+    "abilities":[
+      {
+        "name": "Alquimia Mundial",
+        "type": "Ativa",
+        "description": "Exaurir 1 Coletor Aliado do mapa como [Ação Livre] para escolher um: Reduzir em -1 o Custo de Mana da sua próxima magia E/OU Curar 2 HP de si ou de um aliado."
+      }
+    ]
+  },
+  {
+    "id": "ILUM-U-01",
+    "name": "Servos Invisíveis (Coletor)",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 1,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 2, "mana": 2, "int": 1, "pod": 2, "def": 2, "agi": 2 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Extração", "type": "Base", "description": "A unidade gera esforço no turno ao ser exausta." },
+      { "name": "Servidão Eterna", "type": "União", "description": "Gera ponto de esforço na rodada do adversário unicamente para ativar construções ou magias que requerem esforço." }
+    ]
+  },
+  {
+    "id": "ILUM-U-02",
+    "name": "Lobo Familiar",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 1,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 2, "mana": 2, "int": 3, "pod": 3, "def": 2, "agi": 6 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Movimento Espectral", "type": "Base", "description": "Ignora qualquer penalidade de terreno (Agilidade)." },
+      { "name": "Vínculo Mestre-Servo", "type": "União", "description": "Anexa-se a aliada. O alvo ganha Mov. Espectral e o lobo pode usar INT ou POD como bônus em testes." }
+    ]
+  },
+  {
+    "id": "ILUM-U-03",
+    "name": "Elemental",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 1,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 4, "mana": 3, "int": 4, "pod": 3, "def": 4, "agi": 3 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Aura Elemental", "type": "Base", "description": "Causa 1 de Dano Fixo (ignora defesa) em todas as unidades adjacentes." },
+      { "name": "Infusão", "type": "União", "description": "A área da Aura expande: o alcance passa a ser igual ao dado de INT do Elemental." }
+    ]
+  },
+  {
+    "id": "ILUM-U-04",
+    "name": "Constructor",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 2,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 5, "mana": 10, "int": 10, "pod": 4, "def": 12, "agi": 7 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Descarte", "type": "Base", "description": "Reduz -2 de DEF voluntariamente para anular/remover 1 Debuff de outro atributo." },
+      { "name": "Adaptação Seletiva", "type": "União", "description": "Perde o turno e gasta 2 de Mana para transferir permanentemente +2 pontos para qualquer outro atributo seu." }
+    ]
+  },
+  {
+    "id": "ILUM-U-05",
+    "name": "Mago Aprendiz",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 2,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 4, "mana": 13, "int": 9, "pod": 3, "def": 5, "agi": 6 },
+    "attackType": "Mágico",
+    "abilities":[
+      { "name": "Sede de Conhecimento", "type": "Base", "description": "Reduz em -1 o Custo de Mana da próxima magia." },
+      { "name": "Doutrinação", "type": "União", "description": "Lança as magias com sobrecarga sem considerar seu custo." }
+    ]
+  },
+  {
+    "id": "ILUM-U-06",
+    "name": "Fantasma Assassino",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 2,
+    "isUnion": true,
+    "unionReq": 6,
+    "stats": { "hp": 6, "mana": 5, "int": 7, "pod": 6, "def": 6, "agi": 12 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Predador Perfeito", "type": "Base", "description": "A unidade possui invisibilidade." },
+      { "name": "Ataque Coordenado", "type": "União", "description": "Pode dobrar o ataque em um único alvo ou atacar todos os alvos adjacentes." }
+    ]
+  },
+  {
+    "id": "ILUM-U-07",
+    "name": "Mind Flayer",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 3,
+    "isUnion": false,
+    "stats": { "hp": 7, "mana": 17, "int": 15, "pod": 6, "def": 9, "agi": 10 },
+    "attackType": "Mágico",
+    "abilities":[
+      { "name": "Controlador de Mentes", "type": "Base", "description": "Assume controle da ação de inimigos adjacentes de Tier inferior (I e II). Cada uso drena -2 de Vida (HP) do Mind Flayer." }
+    ]
+  },
+  {
+    "id": "ILUM-U-08",
+    "name": "Mago de Batalha",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 3,
+    "isUnion": false,
+    "stats": { "hp": 10, "mana": 11, "int": 14, "pod": 9, "def": 11, "agi": 12 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Combate Arcano Avançado", "type": "Base", "description": "Pode gastar o turno de movimento para lançar magias. Magias de Tier I lançadas fora da ação padrão não custam mana." }
+    ]
+  },
+  {
+    "id": "ILUM-U-09",
+    "name": "Artífices",
+    "type": "Unidade",
+    "clan": "Iluminados",
+    "tier": 3,
+    "isUnion": false,
+    "stats": { "hp": 6, "mana": 16, "int": 13, "pod": 5, "def": 7, "agi": 15 },
+    "attackType": "Nenhum",
+    "abilities":[
+      { "name": "Núcleo de Mana", "type": "Base", "description": "Sacrifique a unidade. Escolha: 1. Sacar artefato 2. Usar artefato sem destruí-lo 3. Sacar 3 ferramentas 4. Lançar magia sem custo." }
+    ]
+  },
+  {
+    "id": "ILUM-B-01",
+    "name": "Estátua de Luna",
+    "type": "Construção",
+    "clan": "Iluminados",
+    "costText": "Passivo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Brilho do Fim", "type": "Passiva", "description": "Durante a Rodada de Escassez (A Noite), todas as unidades aliadas ligadas a esta região ganham Imunidade Total a Magias e Maldições." }
+    ]
+  },
+  {
+    "id": "ILUM-B-02",
+    "name": "Obelisco Azul",
+    "type": "Construção",
+    "clan": "Iluminados",
+    "costText": "Passivo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Foco de Mana", "type": "Ativa", "description": "Gastar esforço para: I - Todas unidades recuperam 2 mana. II - Reduz custo da magia em 1. III - Reduz 4 de dano mágico na rodada." }
+    ]
+  },
+  {
+    "id": "ILUM-B-03",
+    "name": "Central Ritualística",
+    "type": "Construção",
+    "clan": "Iluminados",
+    "costText": "Ativo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Rito Acelerado", "type": "Ativa", "description": "Gastar esforço para: I - Procurar carta ritual. II - Ignorar requisitos do ritual. III - Reduzir 1 turno o ritual." }
+    ]
+  },
+  {
+    "id": "ILUM-B-04",
+    "name": "Biblioteca Ancestral",
+    "type": "Construção",
+    "clan": "Iluminados",
+    "costText": "Ativo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Saber Arcano", "type": "Ativa", "description": "Gastar esforço para: I - Procurar 2 magias no deck. II - Descartar 1 magia e tornar outra custo zero. III - Devolver magia do descarte." }
+    ]
+  },
+  {
+    "id": "ILUM-B-05",
+    "name": "Torre do Mago",
+    "type": "Construção",
+    "clan": "Iluminados",
+    "costText": "Ativo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Manipulação Real", "type": "Ativa", "description": "Gastar esforço para: I - Aplicar INT na DEF. II - Ignorar custo de sobrecarga. III - Tornar magia instantânea." }
+    ]
+  },
+  {
+    "id": "ILUM-B-06",
+    "name": "Base Iluminada (QG)",
+    "type": "Construção",
+    "clan": "Iluminados",
+    "costText": "Passivo",
+    "stats": { "hp": 50, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Santuário Mágico", "type": "Passiva", "description": "Ganha 2 de mana na região e imunidade a terreno." }
+    ]
+  },
+  {
+    "id": "ILUM-B-07",
+    "name": "Salão de Teletransporte",
+    "type": "Construção",
+    "clan": "Iluminados",
+    "costText": "Passivo",
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "abilities":[
+      { "name": "Portal Estável", "type": "Ativa", "description": "Gastar esforço para: I - Ignorar custo de invocação. II - Teleportar unidades não-campeãs para campeão. III - Teleportar campeão/aliados para base." }
+    ]
+  }
+]

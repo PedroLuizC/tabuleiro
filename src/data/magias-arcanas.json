@@ -1,0 +1,292 @@
+[
+  {
+    "id": "M-ARC-01", "name": "Raio Arcano", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Causa 2 + INT de Dano Mágico." },
+      { "type": "Sobrecarga (+1 Mana)", "name": "Ação Instantânea", "description": "A magia passa a ser considerada instantânea." }
+    ]
+  },
+  {
+    "id": "M-ARC-02", "name": "Laser Prismático", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Causa 1 de dano que ignora a defesa a todas as unidades adjacentes." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Poder Ampliado", "description": "Aumenta o dano para 2 e utiliza o INT como raio." }
+    ]
+  },
+  {
+    "id": "M-ARC-03", "name": "Escudo de Mana", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Reação", "name": "Alcance: Pessoal", "description": "Ao sofrer dano, reduz o impacto em um valor igual ao seu Intelecto." },
+      { "type": "Sobrecarga (+1 Mana)", "name": "Barreira Coletiva", "description": "Expande a redução de dano para aliados adjacentes." }
+    ]
+  },
+  {
+    "id": "M-ARC-04", "name": "Espadas de Mana", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Reação", "name": "Alcance: Pessoal", "description": "Ao acertar um ataque físico que ultrapasse a Defesa, adicione +1 de dano." },
+      { "type": "Sobrecarga (+3 Mana)", "name": "Lâminas Críticas", "description": "O dano adicional é alterado para 1d6." }
+    ]
+  },
+  {
+    "id": "M-ARC-05", "name": "Adaga de Mana", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Corpo a Corpo", "description": "Ao realizar um ataque furtivo, adiciona o seu INT no ataque." }
+    ]
+  },
+  {
+    "id": "M-ARC-06", "name": "Bomba de Mana", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Preparo", "name": "Alcance: Intelecto", "description": "Dá 1d6 de dano no alvo (não ignora defesa)." },
+      { "type": "Sobrecarga (+3 Mana)", "name": "Explosão Arcana", "description": "Adiciona o INT como raio de alcance e soma +1d6 no dano." }
+    ]
+  },
+  {
+    "id": "M-ARC-07", "name": "Esfera de Luz", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Aura", "name": "Alcance: Pessoal", "description": "Conjurador e aliados adjacentes ficam imunes a ataques com Vantagem/Furtivos." },
+      { "type": "Sobrecarga (+1 Mana)", "name": "Brilho Expandido", "description": "O raio da Aura se expande para ser igual ao seu Intelecto." }
+    ]
+  },
+  {
+    "id": "M-ARC-08", "name": "Controlar Animais", "type": "Magia", "clan": "Global", "tier": 3,
+    "stats": { "mana": 3 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Assume o controle permanente de uma Besta/Monstro inimigo que tenha 3 de Vida ou menos." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Dominar Alfa", "description": "Permite controlar uma Besta que tenha até 6 de Vida." }
+    ]
+  },
+  {
+    "id": "M-ARC-09", "name": "Teletransporte", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Move instantaneamente o conjurador para um hexágono livre dentro da Região." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Salto Coletivo", "description": "Teletransporta também todos os aliados adjacentes junto com você." }
+    ]
+  },
+  {
+    "id": "M-ARC-10", "name": "Repulsão", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Reação", "name": "Alcance: Corpo a Corpo", "description": "Ao ser atacado corpo a corpo, empurra o atacante 1 Hex para trás e causa 1 + INT de dano." },
+      { "type": "Sobrecarga (+1 Mana)", "name": "Onda de Choque", "description": "Empurra todos os inimigos adjacentes de uma vez." }
+    ]
+  },
+  {
+    "id": "M-ARC-11", "name": "Aura Mágica", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Aura", "name": "Alcance: Pessoal", "description": "Inimigos adjacentes sofrem -2 em um atributo à sua escolha." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Aura Expandida", "description": "Utiliza o seu Intelecto como raio de alcance do debuff." }
+    ]
+  },
+  {
+    "id": "M-ARC-12", "name": "Runa Explosiva", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Preparo", "name": "Alcance: Corpo a Corpo", "description": "Armadilha invisível disparada ao sofrer dano. Causa 1d6 em inimigos adjacentes." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Atordoamento Arcano", "description": "Inimigos adjacentes também perdem a Fase de Ação." }
+    ]
+  },
+  {
+    "id": "M-ARC-13", "name": "Raízes Invisíveis", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "O alvo fica enraizado (perde o turno de movimento)." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Quebrar Postura", "description": "O alvo também tem sua Defesa zerada nesta rodada." }
+    ]
+  },
+  {
+    "id": "M-ARC-14", "name": "Imbuir Magia", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Corpo a Corpo", "description": "Adiciona +2 ao efeito numérico de uma Ferramenta." },
+      { "type": "Sobrecarga (+1 Mana)", "name": "Imersão Total", "description": "Adiciona seu Intelecto inteiro ao efeito da Ferramenta." }
+    ]
+  },
+  {
+    "id": "M-ARC-15", "name": "Mão Fantasma", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Rouba 1 Ferramenta do inventário de um alvo adjacente." },
+      { "type": "Sobrecarga (+3 Mana)", "name": "Furto Épico", "description": "Rouba 1 Artefato Maior em vez de uma Ferramenta." }
+    ]
+  },
+  {
+    "id": "M-ARC-16", "name": "Braços Espectrais", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Pessoal", "description": "O Conjurador pode usar até 2 Ferramentas neste turno como Ação Livre (sem gastar a Ação Padrão)." },
+      { "type": "Sobrecarga (+3 Mana)", "name": "Frenesi Mágico", "description": "O Conjurador ganha 1 Ação de Ataque extra neste turno." }
+    ]
+  },
+  {
+    "id": "M-ARC-17", "name": "Expandir Mente", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Pessoal", "description": "Reduz em 1 ponto o custo de sua magia." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Quebra de Tempo", "description": "Ganha mais um turno extra exclusivamente para lançar magia." }
+    ]
+  },
+  {
+    "id": "M-ARC-18", "name": "Rajada de Mísseis", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Dispara contra 1d6 alvos diferentes no alcance. Causa 2 de Dano Fixo (Ignora defesa) a cada um." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Fogo Focado", "description": "Permite que o mesmo alvo seja atingido múltiplas vezes pelos mísseis." }
+    ]
+  },
+  {
+    "id": "M-ARC-19", "name": "Desarmar", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Zera o dado de Poder do próximo ataque que o alvo for realizar." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Desintegração Física", "description": "Destrói fisicamente 1 Ferramenta que o alvo possua." }
+    ]
+  },
+  {
+    "id": "M-ARC-20", "name": "Aura do Terror", "type": "Magia", "clan": "Global", "tier": 3,
+    "stats": { "mana": 3 },
+    "abilities": [
+      { "type": "Aura", "name": "Alcance: Pessoal", "description": "Inimigos de Tier estritamente inferior ao seu não podem declarar ataques contra você." },
+      { "type": "Sobrecarga (+1 Mana)", "name": "Paralisia do Pânico", "description": "Inimigos que entrarem na aura perdem o movimento imediatamente." }
+    ]
+  },
+  {
+    "id": "M-ARC-21", "name": "Foco Arcano", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Pessoal", "description": "Sacrifica (zera) seu próprio dado de Defesa para aumentar seu Intelecto em +3." }
+    ]
+  },
+  {
+    "id": "M-ARC-22", "name": "Ler Mentes", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Pelo resto da rodada, qualquer ataque contra você é feito com Desvantagem." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Leitura Profunda", "description": "Aumenta a penalidade do inimigo para Desvantagem Nível 2." }
+    ]
+  },
+  {
+    "id": "M-ARC-23", "name": "Mente de Pedra", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Pessoal", "description": "O alvo fica completamente imune a magias Ilusórias." },
+      { "type": "Sobrecarga (+1 Mana)", "name": "Barreira Cognitiva", "description": "A Intelecto (INT) dessa unidade não pode ser reduzida por feitiços/ataques." }
+    ]
+  },
+  {
+    "id": "M-ARC-24", "name": "Teleporte Caótico", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto / 2", "description": "Troca fisicamente a posição do Conjurador e seus aliados adjacentes pela posição do Alvo e inimigos adjacentes a ele." }
+    ]
+  },
+  {
+    "id": "M-ARC-25", "name": "Banimento", "type": "Magia", "clan": "Global", "tier": 6,
+    "stats": { "mana": 6 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Manda o alvo de volta para a base (se Tier IV ou V) ou Exila permanentemente (remove do jogo) se for Tier I, II ou III." }
+    ]
+  },
+  {
+    "id": "M-ARC-26", "name": "Barreira Tetraédrica", "type": "Magia", "clan": "Global", "tier": 3,
+    "stats": { "mana": 3 },
+    "abilities": [
+      { "type": "Aura", "name": "Alcance: Pessoal", "description": "O mago fica imóvel. Conjurador e aliados adjacentes ficam imunes a ataques corpo a corpo." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Casulo Perfeito", "description": "Adiciona imunidade contra ataques à distância e magias." }
+    ]
+  },
+  {
+    "id": "M-ARC-27", "name": "Campo Anti-Magia", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [
+      { "type": "Clima", "name": "Alcance: Região", "description": "Nega completamente a recuperação de mana de todas as unidades na região." }
+    ]
+  },
+  {
+    "id": "M-ARC-28", "name": "Campo de Força", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [
+      { "type": "Clima", "name": "Alcance: Região", "description": "Cria um Domo. Inimigos devem causar dano ao domo (Vida = 2x o Intelecto do Mago) antes de poderem entrar/sair ou atirar através." }
+    ]
+  },
+  {
+    "id": "M-ARC-29", "name": "Vínculo: Mestre/Servo", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [
+      { "type": "Aura", "name": "Alcance: Pessoal", "description": "A unidade perde a defesa. Unidades adjacentes utilizam a INT do conjurador como bônus." }
+    ]
+  },
+  {
+    "id": "M-ARC-30", "name": "Destruir Artefato", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Pessoal", "description": "Destrói 1 Artefato seu para recuperar todos os seus HP e limpar efeitos negativos." }
+    ]
+  },
+  {
+    "id": "M-ARC-31", "name": "Armadura Arcana", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Pessoal", "description": "(Custo mínimo 1). O Conjurador drena toda a sua Mana restante e adiciona o dobro desse valor como HP (Vida) Temporário." }
+    ]
+  },
+  {
+    "id": "M-ARC-32", "name": "Correntes Arcanas", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "Puxa forçosamente um alvo inimigo para o hexágono imediatamente adjacente a você." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Esmagamento Gravitacional", "description": "O inimigo puxado também perde a Ação." }
+    ]
+  },
+  {
+    "id": "M-ARC-33", "name": "Silêncio", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Intelecto", "description": "O alvo fica impossibilitado de conjurar magias de qualquer escola até a próxima rodada de Escassez." }
+    ]
+  },
+  {
+    "id": "M-ARC-34", "name": "Reflexo", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Reação", "name": "Alcance: Pessoal", "description": "Ao ser alvo de um ataque à distância ou magia de alvo único, anula o efeito e rebate-o contra o atacante." }
+    ]
+  },
+  {
+    "id": "M-ARC-35", "name": "Transfusão", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Corpo a Corpo", "description": "Transfere 1 Efeito Negativo (Debuff) que estava em você para uma unidade inimiga adjacente." },
+      { "type": "Sobrecarga (+2 Mana)", "name": "Limpeza Absoluta", "description": "Transfere TODOS os seus Efeitos Negativos simultaneamente." }
+    ]
+  },
+  {
+    "id": "M-ARC-36", "name": "Telecinese", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [
+      { "type": "Reação", "name": "Alcance: Intelecto", "description": "Permite que o mago utilize 1 Ferramenta em seu inventário como uma Ação de Reação (Instantânea) fora do seu turno." }
+    ]
+  },
+  {
+    "id": "M-ARC-37", "name": "Sobrecarregar Magia", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [
+      { "type": "Aura", "name": "Alcance: Pessoal", "description": "Dobra o efeito da próxima magia lançada." }
+    ]
+  },
+  {
+    "id": "M-ARC-38", "name": "Imbuir Mana: Essência", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [
+      { "type": "Ação", "name": "Alcance: Pessoal", "description": "Escolha uma Escola (Sonho, Sangue, Alteração, Invocação, Alma). A próxima magia conjurada dessa escola tem seus efeitos numéricos multiplicados por 2." }
+    ]
+  }
+]

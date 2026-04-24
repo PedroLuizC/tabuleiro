@@ -1,0 +1,145 @@
+[{
+    "id": "BESTA-01",
+    "name": "Alcateia de Lobos",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 1,
+    "stats": { "hp": 6, "mana": 0, "int": 0, "pod": 4, "def": 3, "agi": 4 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Ataque da Matilha", "type": "Passiva", "description": "Em vez do ataque normal, atacam 3 vezes seguidas. Resolva os 3 ataques e aplique apenas aquele que causar o maior dano." }
+    ]
+  },
+  {
+    "id": "BESTA-02",
+    "name": "Tribo Goblin",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 1,
+    "stats": { "hp": 7, "mana": 0, "int": 0, "pod": 6, "def": 4, "agi": 5 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Traiçoeiros", "type": "Passiva", "description": "Se o dano físico desta criatura ultrapassar a sua Defesa, ela rouba permanentemente 1 Ferramenta do seu inventário." }
+    ]
+  },
+  {
+    "id": "BESTA-03",
+    "name": "Enxame de Insetos",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 1,
+    "stats": { "hp": 8, "mana": 0, "int": 0, "pod": 3, "def": 0, "agi": 6 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Poder do Enxame", "type": "Passiva", "description": "Minúsculos e letais. O dano causado pelo ataque do Enxame ignora a armadura inimiga (Dano Fixo)." }
+    ]
+  },
+  {
+    "id": "BESTA-04",
+    "name": "Aranhas Lobo",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 2,
+    "stats": { "hp": 10, "mana": 0, "int": 0, "pod": 5, "def": 4, "agi": 4 },
+    "attackType": "Versátil",
+    "abilities":[
+      { "name": "Rede de Teia", "type": "Passiva", "description": "Lança uma rede no alvo (Alcance = POD). A unidade atingida perde totalmente o seu próximo movimento (Enraizada)." }
+    ]
+  },
+  {
+    "id": "BESTA-05",
+    "name": "Fungos Sencientes",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 2,
+    "stats": { "hp": 8, "mana": 0, "int": 0, "pod": 8, "def": 5, "agi": 2 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Contaminação", "type": "Passiva", "description": "Esporos mortais. Qualquer unidade que morrer em um hexágono adjacente ao Fungo, é reanimada como um novo Fungo Senciente." }
+    ]
+  },
+  {
+    "id": "BESTA-06",
+    "name": "Abutres Gigantes",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 2,
+    "stats": { "hp": 14, "mana": 0, "int": 0, "pod": 5, "def": 1, "agi": 4 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Assalto Aéreo", "type": "Passiva", "description": "(Uma vez): Se o ataque furar sua Defesa, o Abutre te agarra e te voa até o fim do deslocamento dele, soltando você em outro ponto." }
+    ]
+  },
+  {
+    "id": "BESTA-07",
+    "name": "Minotauro",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 3,
+    "stats": { "hp": 16, "mana": 0, "int": 0, "pod": 7, "def": 5, "agi": 3 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Fúria Implacável", "type": "Passiva", "description": "Ele rola 2d6 + POD na resolução do ataque ao invés do tradicional 1d6. O dano é esmagador." }
+    ]
+  },
+  {
+    "id": "BESTA-08",
+    "name": "Urso do Caos",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 3,
+    "stats": { "hp": 12, "mana": 0, "int": 0, "pod": 6, "def": 10, "agi": 4 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Aura do Caos", "type": "Passiva", "description": "Sorteie um atributo (1d6). Todas as unidades adjacentes perdem 1 ponto máximo desse atributo permanentemente." }
+    ]
+  },
+  {
+    "id": "BESTA-09",
+    "name": "Mantícora",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 4,
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 8, "def": 4, "agi": 4 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Veneno Mágico", "type": "Passiva", "description": "Se causar dano na Vida, você é envenenado (1 Dano Direto/Rodada) e fica magicamente Impossibilitado de receber Curas." }
+    ]
+  },
+  {
+    "id": "BESTA-10",
+    "name": "Skinwalker",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 4,
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 0, "def": 0, "agi": 0 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Doppelganger", "type": "Passiva", "description": "Copia perfeitamente as estatísticas e habilidades de uma unidade que ver (Prioriza Campeões). Sem alvo, usa a ficha base de 20 HP." }
+    ]
+  },
+  {
+    "id": "BESTA-11",
+    "name": "Lich Ancião",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 4,
+    "stats": { "hp": 6, "mana": 20, "int": 0, "pod": 6, "def": 10, "agi": 2 },
+    "attackType": "Versátil",
+    "abilities": [
+      { "name": "A Morte [Aura]", "type": "Passiva", "description": "Adjacentes sofrem 1 Dano Fixo. Imune a Maldições/Bênçãos. Unidades Tier I não o ferem. Qualquer ser morto perto dele vira seu zumbi." }
+    ]
+  },
+  {
+    "id": "BESTA-12",
+    "name": "Dragão Jovem",
+    "type": "Criatura",
+    "clan": "Monstro",
+    "tier": 4,
+    "stats": { "hp": 20, "mana": 0, "int": 0, "pod": 12, "def": 12, "agi": 12 },
+    "attackType": "Corpo a Corpo",
+    "abilities":[
+      { "name": "Poder Dracônico", "type": "Passiva", "description": "[Aura] do Terror e Bafo de Fogo. Imune a furtividade/maldições. Tropas comuns (Tier I) que pisarem na Aura morrem instantaneamente de pavor." }
+    ]
+  }
+]

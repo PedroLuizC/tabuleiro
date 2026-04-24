@@ -1,0 +1,50 @@
+[
+  {
+    "id": "TG-01", "name": "Difamação", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Campeão Inimigo", "type": "Ação", "description": "O campeão alvo e suas unidades adjacentes perdem o turno." }]
+  },
+  {
+    "id": "TG-02", "name": "Emboscada", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Unidade Aliada Sozinha", "type": "Preparo", "description": "Se a unidade isolada sofrer ataque, teleporte as unidades mais próximas para cercar o alvo atacante." }]
+  },
+  {
+    "id": "TG-03", "name": "Sacrifício Nobre", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Ter um aliado adjacente", "type": "Reação", "description": "Quando o alvo sofrer dano, pode sacrificar uma unidade adjacente para ignorar o dano." }]
+  },
+  {
+    "id": "TG-04", "name": "Investida", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Unidades em União", "type": "Ação", "description": "Ganham um turno de movimento extra. Se o movimento for usado para atacar corpo a corpo, ganham +4 de Poder." }]
+  },
+  {
+    "id": "TG-05", "name": "Falange Hex", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Espaços vazios ao redor", "type": "Ação", "description": "Unidades cercam um hexágono. Para cada unidade que sofreu esta ação, ganha +1 defesa (max: 6)." }]
+  },
+  {
+    "id": "TG-06", "name": "Hino de Guerra", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Combate em Campo Aberto", "type": "Ação", "description": "A unidade da região ganha +1 turno de ataque." }]
+  },
+  {
+    "id": "TG-07", "name": "Contrato de Assass.", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Noite (Escassez) ou Invisível", "type": "Ação", "description": "O jogador rola 1d6. Mata instantaneamente o alvo que tiver o tier igual ao tirado no dado." }]
+  },
+  {
+    "id": "TG-08", "name": "Ataque Coordenado", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: +1 unidade atacando", "type": "Ação", "description": "O alvo sofre 2 de dano automático extra para cada unidade adjacente que também atacou o alvo." }]
+  },
+  {
+    "id": "TG-09", "name": "Exploração Tática", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Região Sem Inimigos", "type": "Ação", "description": "Unidades movem ignorando penalidade de terreno. Ao explorar, saca o Dobro de Loot/Artefatos." }]
+  },
+  {
+    "id": "TG-10", "name": "Base de Campanha", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: 1 Campeão Fixo", "type": "Ação", "description": "Se o campeão abdicar de sua ação completa, a região ganha efeitos de Base na rodada atual." }]
+  },
+  {
+    "id": "TG-11", "name": "Roubo de Arquivos", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Inimigo ter cartas na mão", "type": "Ação", "description": "O jogador alvo mostra a mão de cartas. Você escolhe uma carta para descartar." }]
+  },
+  {
+    "id": "TG-12", "name": "Traidor Persuasivo", "type": "Tática de Guerrilha", "clan": "Global",
+    "abilities": [{ "name": "Gatilho: Alvo com aliado adjacente", "type": "Ação/Preparo", "description": "A unidade alvo sofre um ataque do próprio aliado." }]
+  }
+]

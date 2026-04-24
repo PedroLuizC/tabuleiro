@@ -1,0 +1,127 @@
+[
+  {
+    "id": "M-GEL-01", "name": "Lança de Gelo", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [{ "type": "Gelo", "name": "Alcance: Intelecto", "description": "Dano: 2 + INT. Se causar dano na Vida, o alvo sofre -2 Agilidade (Permanente)." }]
+  },
+  {
+    "id": "M-FOG-02", "name": "Bola de Fogo", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [{ "type": "Fogo", "name": "Alcance: Intelecto", "description": "Dano: 3 + INT. Causa dano no alvo primário e em todas as unidades adjacentes a ele. Não ignora obstáculos." }]
+  },
+  {
+    "id": "M-RAI-03", "name": "Raios Saltitantes", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [{ "type": "Raio", "name": "Alcance: Intelecto", "description": "Dano: 2 + INT. Se causar dano na Vida, o alvo sofre -2 Intelecto (Permanente)." }]
+  },
+  {
+    "id": "M-TER-04", "name": "Grande Pedregulho", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [{ "type": "Terra", "name": "Alcance: Intelecto", "description": "Dano: 2 + INT. Se causar dano na Vida, o alvo sofre -2 Defesa (Permanente)." }]
+  },
+  {
+    "id": "M-AR-05", "name": "Chicote de Ar", "type": "Magia", "clan": "Global", "tier": 1,
+    "stats": { "mana": 1 },
+    "abilities": [{ "type": "Ar", "name": "Alcance: Corpo a Corpo", "description": "Dano: 1 + INT. Empurra o alvo para longe uma quantidade de casas igual ao dano que ultrapassou a Defesa." }]
+  },
+  {
+    "id": "M-GEL-06", "name": "Aura de Gelo", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [{ "type": "Aura (Gelo)", "name": "Alcance: Corpo a Corpo", "description": "Inimigos adjacentes sofrem -2 de Agilidade e -2 de Poder." }]
+  },
+  {
+    "id": "M-FOG-07", "name": "Aura de Fogo", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [{ "type": "Aura (Fogo)", "name": "Alcance: Corpo a Corpo", "description": "Inimigos adjacentes sofrem +2 de dano extra sempre que a Defesa deles for ultrapassada por qualquer ataque." }]
+  },
+  {
+    "id": "M-RAI-08", "name": "Aura de Raio", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [{ "type": "Aura (Raio)", "name": "Alcance: Corpo a Corpo", "description": "Inimigos adjacentes sofrem -2 de Intelecto." }]
+  },
+  {
+    "id": "M-TER-09", "name": "Aura de Areia", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [{ "type": "Aura (Terra)", "name": "Alcance: Corpo a Corpo", "description": "Inimigos adjacentes sofrem -2 de Defesa." }]
+  },
+  {
+    "id": "M-AR-10", "name": "Aura do Vento", "type": "Magia", "clan": "Global", "tier": 2,
+    "stats": { "mana": 2 },
+    "abilities": [{ "type": "Aura (Vento)", "name": "Alcance: Pessoal", "description": "O conjurador recebe +2 de Agilidade e ignorar terreno." }]
+  },
+  {
+    "id": "M-CLI-11", "name": "Clima: Chuva Torrencial", "type": "Magia", "clan": "Global", "tier": 3,
+    "stats": { "mana": 3 },
+    "abilities": [{ "type": "Clima (Água)", "name": "Alcance: Região (Forte)", "description": "Aumenta o gasto de todas as magias na Região em +1 de Mana." }]
+  },
+  {
+    "id": "M-CLI-12", "name": "Clima: Nevasca", "type": "Magia", "clan": "Global", "tier": 3,
+    "stats": { "mana": 3 },
+    "abilities": [{ "type": "Clima (Gelo)", "name": "Alcance: Região (Forte)", "description": "Todas as outras unidades dentro da Região ancorada sofrem -2 de Agilidade." }]
+  },
+  {
+    "id": "M-CLI-13", "name": "Clima: Tempestade de Raios", "type": "Magia", "clan": "Global", "tier": 3,
+    "stats": { "mana": 3 },
+    "abilities": [{ "type": "Clima (Raio)", "name": "Alcance: Região (Forte)", "description": "No início do turno de qualquer outra unidade na Região, ela sofre 2 de Dano Fixo (ignora Defesa)." }]
+  },
+  {
+    "id": "M-CLI-14", "name": "Clima: Sol Escaldante", "type": "Magia", "clan": "Global", "tier": 3,
+    "stats": { "mana": 3 },
+    "abilities": [{ "type": "Clima (Fogo)", "name": "Alcance: Região (Forte)", "description": "Todas as outras unidades dentro da Região ancorada sofrem -2 de Poder e -2 de Intelecto." }]
+  },
+  {
+    "id": "M-CLI-15", "name": "Clima: Tempo Limpo", "type": "Magia", "clan": "Global", "tier": 3,
+    "stats": { "mana": 3 },
+    "abilities": [{ "type": "Clima", "name": "Alcance: Região (Forte)", "description": "Remove imediatamente qualquer clima ativo no Forte. Impede que novos climas sejam conjurados nesta Região até a próxima Escassez." }]
+  },
+  {
+    "id": "M-GEL-16", "name": "Toque Glacial", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [{ "type": "Gelo", "name": "Alcance: Corpo a Corpo", "description": "Dano: 4 + INT. Se causar dano na Vida, o alvo fica [Congelado] (Perde a fase de Movimento até receber outro dano)." }]
+  },
+  {
+    "id": "M-FOG-17", "name": "Bafo de Fogo", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [{ "type": "Fogo", "name": "Alcance: Cone (Tamanho INT)", "description": "Utiliza o POD para aumentar a distância do cone e a INT como base de dano. Dano: INT." }]
+  },
+  {
+    "id": "M-RAI-18", "name": "Raio Ascendente Vermelho", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [{ "type": "Raio", "name": "Alcance: Intelecto", "description": "Dano: 4 + INT. Para cada 4 pontos de dano que ultrapassarem a Defesa, o alvo perde -2 de Intelecto." }]
+  },
+  {
+    "id": "M-TER-19", "name": "Deformação Geolítica", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [{ "type": "Terra", "name": "Alcance: Intelecto", "description": "Dano: 4 + INT. Todos os inimigos adjacentes ao alvo que sofrerem dano têm sua Defesa base reduzida a 0 para a resolução deste ataque." }]
+  },
+  {
+    "id": "M-AR-20", "name": "Véu de Ar", "type": "Magia", "clan": "Global", "tier": 4,
+    "stats": { "mana": 4 },
+    "abilities": [{ "type": "Vento", "name": "Alcance: Pessoal", "description": "O conjurador ignora totalmente ataques físicos (corpo a corpo e à distância) por 1 rodada completa." }]
+  },
+  {
+    "id": "M-GEL-21", "name": "Frio Absoluto", "type": "Magia", "clan": "Global", "tier": 5,
+    "stats": { "mana": 6 },
+    "abilities": [{ "type": "Clima (Gelo)", "name": "Alcance: Região (Forte)", "description": "Zera a Agilidade de todos na Região. As unidades tomam dano igual à agilidade perdida." }]
+  },
+  {
+    "id": "M-FOG-22", "name": "Chuva de Meteoros", "type": "Magia", "clan": "Global", "tier": 5,
+    "stats": { "mana": 6 },
+    "abilities": [{ "type": "Clima (Fogo)", "name": "Alcance: Região (Forte)", "description": "Dano: 6 + INT. Causa dano massivo a todos na Região na conjuração. No início de cada rodada até a Escassez, causa +2 de Dano Fixo adicional a todos." }]
+  },
+  {
+    "id": "M-RAI-23", "name": "Raios Gama", "type": "Magia", "clan": "Global", "tier": 5,
+    "stats": { "mana": 6 },
+    "abilities": [{ "type": "Raio", "name": "Alcance: Intelecto", "description": "O Dano gerado (6 + INT vs Defesa) não atinge a Vida. Em vez disso, é subtraído diretamente dos dados de MANA do alvo." }]
+  },
+  {
+    "id": "M-TER-24", "name": "Terremoto", "type": "Magia", "clan": "Global", "tier": 5,
+    "stats": { "mana": 6 },
+    "abilities": [{ "type": "Terra", "name": "Alcance: Região (Forte)", "description": "Dano: POD + INT. O dano atinge todas as unidades da Região. Multiplique o dano final x3 se o alvo for uma Construção." }]
+  },
+  {
+    "id": "M-AR-25", "name": "Tornado Cataclísmico", "type": "Magia", "clan": "Global", "tier": 5,
+    "stats": { "mana": 6 },
+    "abilities": [{ "type": "Vento", "name": "Alcance: Região (Forte)", "description": "Dano: 4 + INT. Além do dano, expulsa instantaneamente todas as unidades do bioma, movendo-as para hexágonos fora das bordas da Região." }]
+  }
+]

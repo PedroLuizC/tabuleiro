@@ -1,0 +1,316 @@
+[{
+    "id": "LOC-19",
+    "name": "Goblins Saqueadores",
+    "category": "Tribos",
+    "description": "[Teste de Atributos] Perdedor do teste cede 2d6 Materiais (Esforço) aos goblins. Novo teste exigido a cada 4 rodadas.",
+    "lore": "Pequenos, covardes, mas sempre levam o que é seu."
+  },
+  {
+    "id": "LOC-20",
+    "name": "Orcs Guerreiros",
+    "category": "Tribos",
+    "description": "[Teste de Atributos] Se houver tropas lá, o perdedor do teste sofre 1d6 de Dano Fixo distribuído entre suas unidades.",
+    "lore": "A lei do mais forte dita o acampamento."
+  },
+  {
+    "id": "LOC-24",
+    "name": "Tribo das Fadas",
+    "category": "Tribos",
+    "description": "Jogadores podem pagar 5 Esforço para que as Fadas teletransportem unidades aliadas de volta à Base.",
+    "lore": "Mágicas, fofas, honestas e surpreendentemente capitalistas."
+  },
+  {
+    "id": "LOC-25",
+    "name": "Reino dos Elfos",
+    "category": "Tribos",
+    "description": "Proteção mercenária. O jogador pode pagar 1 Esforço/rodada. Se o fizer, a Região funciona como uma Base aliada (Cura).",
+    "lore": "O rei elfo é justo, principalmente com seus parceiros."
+  },
+  {
+    "id": "LOC-26",
+    "name": "Reino dos Anões",
+    "category": "Tribos",
+    "description": "Se entregar a eles um Coletor Nível Máximo (Tier V), os anões abrem túneis, permitindo sair em montanhas a 2 Hex de distância.",
+    "lore": "Eles só pensam em trabalho e mão de obra."
+  },
+  {
+    "id": "LOC-44",
+    "name": "Tribo: Homens-Fera",
+    "category": "Tribos",
+    "description": "Apenas Campeões podem entrar. Gasta-se 8 Esforço para invocar um Monstro do mapa já 'Domado' a seu favor.",
+    "lore": "Súditos do Rei dos Monstros. Eles negociam feras por especiarias."
+  },
+  {
+    "id": "LOC-02",
+    "name": "Arena dos Campeões",
+    "category": "Templos",
+    "description": "Combate de Honra. Apenas os Campeões entram; o vencedor da luta ganha o jogo. Jogadores criam regras extras se ambos concordarem.",
+    "lore": "Criada e honrada desde tempos imemoriais."
+  },
+  {
+    "id": "LOC-03",
+    "name": "Templo do Comércio",
+    "category": "Templos",
+    "description": "[Combate Proibido] Artefatos destruídos vêm para cá. Podem ser comprados por 10 Esforço. Permite negociação entre jogadores.",
+    "lore": "Administrado pelo deus das negociações."
+  },
+  {
+    "id": "LOC-05",
+    "name": "Templo Malevolente",
+    "category": "Templos",
+    "description": "Aura letal. A cada 3 rodadas, todos dentro do templo sofrem 2 de Dano que ignora totalmente a Defesa.",
+    "lore": "Contém a ira de deuses malignos esquecidos."
+  },
+  {
+    "id": "LOC-15",
+    "name": "Trono dos Deuses",
+    "category": "Templos",
+    "description": "O Campeão que sentar fica imóvel e indefeso por 5 rodadas. Tropas aliadas ganham: Ignorar terreno, Imune Furtivo e -2 Dano recebido.",
+    "lore": "Somente alguém digno e disposto ao sacrifício pode usá-lo."
+  },
+  {
+    "id": "LOC-27",
+    "name": "O Monastério",
+    "category": "Templos",
+    "description": "[Combate Proibido] Gasta-se 1 Esforço para curar 3 HP ou remover maldições de uma unidade aliada lá dentro.",
+    "lore": "Monges que não saem de casa, mas conhecem a cura."
+  },
+  {
+    "id": "LOC-29",
+    "name": "Monte da Revelação",
+    "category": "Templos",
+    "description": "A conexão espiritual amplifica a alma. As Habilidades Passivas dos Campeões na região têm seus efeitos Dobrados.",
+    "lore": "Sábios vieram ver o nascer do dia e descobrir a si mesmos."
+  },
+  {
+    "id": "LOC-34",
+    "name": "Monumento do Gato",
+    "category": "Templos",
+    "description": "Exige 1 rodada e 1 Esforço para venerar. Se o jogador se recusar, é banido e empurrado para o hexágono anterior.",
+    "lore": "Alimente! Faça carinho! Ore... ou sofra as consequências."
+  },
+  {
+    "id": "LOC-37",
+    "name": "Prisão Infernal",
+    "category": "Domínios do Abismo",
+    "description": "[Ganância] Para conseguir sair desse local, o jogador deve pagar 3 materiais ou destruir (matar) uma unidade própria.",
+    "lore": "O príncipe da ganância governa. Tem que pagar para passar."
+  },
+  {
+    "id": "LOC-38",
+    "name": "Pântanos de Sangue",
+    "category": "Domínios do Abismo",
+    "description": "[Gula] Ao matar um inimigo dentro desta região, o jogador que morreu perde instantaneamente 2 Esforço.",
+    "lore": "Dê comida para as crias da Gula, e será recompensado."
+  },
+  {
+    "id": "LOC-39",
+    "name": "Campos de Valhalla",
+    "category": "Domínios do Abismo",
+    "description": "[Ira] Unidades perdem buffs. Porém, ao matarem um inimigo aqui, recuperam +3 HP e a matança continua.",
+    "lore": "A guerra TEM que continuar."
+  },
+  {
+    "id": "LOC-40",
+    "name": "Falso Éden",
+    "category": "Domínios do Abismo",
+    "description": "[Preguiça] Campeões perdem -1 AGI permanente para negar o turno de um inimigo. Pode zerar a AGI para anular a rodada inteira dele.",
+    "lore": "Descanse. Amaldiçoe os que não descansam."
+  },
+  {
+    "id": "LOC-41",
+    "name": "Eldorado",
+    "category": "Domínios do Abismo",
+    "description": "[Luxúria] Campeões podem sacrificar 1 Coletor Nível Máximo à força para rolar 4d6 de Materiais diretamente para sua conta.",
+    "lore": "O trabalho é bem recompensado às custas do povo."
+  },
+  {
+    "id": "LOC-42",
+    "name": "Cidade das Sombras",
+    "category": "Domínios do Abismo",
+    "description": "[Inveja] Todos os efeitos positivos, auras e bônus passivos de Construções são anulados/desligados dentro desta área.",
+    "lore": "Se eu não tenho, ninguém pode ter."
+  },
+  {
+    "id": "LOC-43",
+    "name": "Deserto Branco",
+    "category": "Domínios do Abismo",
+    "description": "[Orgulho] Unidades têm sua Defesa reduzida a 0. Para bloquear danos, devem queimar 5 Materiais por ataque sofrido.",
+    "lore": "Tire sua armadura. Que vença o melhor."
+  },
+  {
+    "id": "LOC-45",
+    "name": "Deserto Monstruoso",
+    "category": "Domínios do Abismo",
+    "description": "[A Realeza] [Combate Proibido] Se alguém declarar um ataque aqui, a unidade é devorada viva por vermes gigantes in-matáveis.",
+    "lore": "Imperadores do Deserto. Sobrinhos do Rei."
+  },
+  {
+    "id": "LOC-01",
+    "name": "Terra Devastada",
+    "category": "Anomalias Mágicas",
+    "description": "Drenagem. Toda criatura aqui perde 1 de Magia/Mana no início da rodada.",
+    "lore": "A magia ainda não se restaurou neste antigo campo de batalha."
+  },
+  {
+    "id": "LOC-04",
+    "name": "Montanhas Douradas",
+    "category": "Anomalias Mágicas",
+    "description": "Gera 1 Dragão que guarda o local. Quem matá-lo ganha 10 Esforço e 1 Artefato. O Dragão não sofre efeitos fora da região.",
+    "lore": "Acumulou riquezas por milênios. Quem irá conquistá-lo?"
+  },
+  {
+    "id": "LOC-06",
+    "name": "Cidadela Onírica",
+    "category": "Anomalias Mágicas",
+    "description": "A rede arcana é mercantilizada. Todas as magias passam a custar 2 Esforço para serem lançadas em vez de Mana.",
+    "lore": "Lar da Deusa da Magia. Ela gosta de ver o uso de suas invenções."
+  },
+  {
+    "id": "LOC-07",
+    "name": "Floresta Selvagem",
+    "category": "Anomalias Mágicas",
+    "description": "Rola-se 2x o encontro de Monstros. As feras mortas aqui ressuscitam após 6 rodadas como fantasmas presos ao local.",
+    "lore": "O berço de todas as criaturas do mundo."
+  },
+  {
+    "id": "LOC-08",
+    "name": "Planalto do Trevo",
+    "category": "Anomalias Mágicas",
+    "description": "Jogadores apostam quantas unidades vão morrer em 5 rodadas. Ganha 5 materiais por acerto. Se empatarem, ambos perdem 20.",
+    "lore": "Das palavras do Leprechaun: A vida é uma aposta."
+  },
+  {
+    "id": "LOC-09",
+    "name": "Labirinto do Fauno",
+    "category": "Anomalias Mágicas",
+    "description": "Anula a tag 'Ignorar Terreno' das unidades. A penalidade de Agilidade do bioma é agravada em -2 para todos.",
+    "lore": "Feito por uma criatura que ninguém nunca viu."
+  },
+  {
+    "id": "LOC-10",
+    "name": "Garganta do Mundo",
+    "category": "Anomalias Mágicas",
+    "description": "Unidades sofrem -1 de AGI a cada 3 rodadas. Se a AGI cair a zero, caem no abismo e morrem na hora. (Campeões imunes).",
+    "lore": "Buracos que levam para abismos sem fim."
+  },
+  {
+    "id": "LOC-11",
+    "name": "Planícies Caóticas",
+    "category": "Anomalias Mágicas",
+    "description": "Todas as unidades perdem -2 em TODOS os atributos (exceto Vida e Mana) enquanto permanecerem lá dentro.",
+    "lore": "Neve. Raios. Terremotos. Tudo em um só lugar."
+  },
+  {
+    "id": "LOC-12",
+    "name": "Picos Gêmeos",
+    "category": "Anomalias Mágicas",
+    "description": "A cada 3 rodadas, os jogadores rolam 1d6. O vencedor assume o controle do movimento das tropas do perdedor por 1 rodada.",
+    "lore": "Almas de irmãos opostos que agora querem a mesma coisa."
+  },
+  {
+    "id": "LOC-13",
+    "name": "Vulcan",
+    "category": "Anomalias Mágicas",
+    "description": "A cada 5 rodadas, o vulcão cospe: 1 de Dano Fixo espalhado em todos os alvos do mapa (ignora defesa, exceto construções).",
+    "lore": "O maior vulcão do mundo. O fim de tudo."
+  },
+  {
+    "id": "LOC-14",
+    "name": "Reino em Ruínas",
+    "category": "Anomalias Mágicas",
+    "description": "Qualquer unidade que morrer aqui retorna instantaneamente como um morto-vivo sem clã, preso à região.",
+    "lore": "Sucumbiu à magia das trevas. Vagam sem descanso."
+  },
+  {
+    "id": "LOC-16",
+    "name": "Torre de Marfim",
+    "category": "Anomalias Mágicas",
+    "description": "Jogadores podem sacrificar 15 Pontos de Status Permanentes por 1 Artefato; ou 20 pontos por 4 Esforços.",
+    "lore": "O conhecimento vai parar na torre, para quem for louco de usá-la."
+  },
+  {
+    "id": "LOC-17",
+    "name": "Pântano dos Insetos",
+    "category": "Anomalias Mágicas",
+    "description": "A cada 2 rodadas, os jogadores rolam 1d6. O perdedor sofre 1d6 de Dano a ser distribuído entre suas unidades.",
+    "lore": "Seres covardes que querem carne desavisada."
+  },
+  {
+    "id": "LOC-18",
+    "name": "Poço dos Desejos",
+    "category": "Anomalias Mágicas",
+    "description": "Campeões podem rolar 2d6 ao entrar (1 chance). Se tirar 12 exato, um desejo é atendido: Ganha 1 Artefato de graça.",
+    "lore": "Tantas promessas a ponto de forças maiores escutarem."
+  },
+  {
+    "id": "LOC-21",
+    "name": "Terras Corrompidas",
+    "category": "Anomalias Mágicas",
+    "description": "Região morta: Não gera extração/esforço. Sempre que alguém morre ali, a corrupção se expande para 1 hexágono vizinho.",
+    "lore": "Tentaram criar uma arma biológica. Se arrependeram."
+  },
+  {
+    "id": "LOC-22",
+    "name": "Lago Yin Yang",
+    "category": "Anomalias Mágicas",
+    "description": "Ataques Físicos base mudam: Rola-se para ver se ultrapassa DEF. Se ultrapassar, o dano é travado em 2 de Dano Fixo.",
+    "lore": "A jornada não é sobre poder, é sobre equilíbrio."
+  },
+  {
+    "id": "LOC-23",
+    "name": "Campo de Testes",
+    "category": "Anomalias Mágicas",
+    "description": "Qualquer Artefato usado aqui tem seu poder duplicado. Mas para sair da região, você é obrigado a deixar o Artefato no chão.",
+    "lore": "Para evitar que destruíssem o mundo, ele criou esse campo."
+  },
+  {
+    "id": "LOC-28",
+    "name": "Mar Primordial",
+    "category": "Anomalias Mágicas",
+    "description": "O berço. Qualquer unidade que morrer numa Rodada Múltipla de 10 (10, 20, 30...) ressuscita intacta na rodada seguinte.",
+    "lore": "Daqui a vida surgiu."
+  },
+  {
+    "id": "LOC-30",
+    "name": "Caverna da Medusa",
+    "category": "Anomalias Mágicas",
+    "description": "[Teste] Ao entrar, quem rolar menor valor nos dados sofre a ira da Medusa: Destrói uma ferramenta.",
+    "lore": "O poder petrificante que amaldiçoa tudo que brilha."
+  },
+  {
+    "id": "LOC-31",
+    "name": "Túmulo do Druida",
+    "category": "Anomalias Mágicas",
+    "description": "Magia Primal Extrema. É terminantemente proibido equipar ou usar Ferramentas tecnológicas nesta região.",
+    "lore": "O fazendeiro é deus e as árvores... somos nozes."
+  },
+  {
+    "id": "LOC-32",
+    "name": "Lago das Ninfas",
+    "category": "Anomalias Mágicas",
+    "description": "O Canto da Sereia.[Teste de INT]: Quem falhar no teste de vontade fica hipnotizado e proibido de realizar ataques.",
+    "lore": "A beleza... a voz... as lendas são reais."
+  },
+  {
+    "id": "LOC-33",
+    "name": "Cemitério de Dragões",
+    "category": "Anomalias Mágicas",
+    "description": "Anti-Magia pesada. Todos os Artefatos perdem as suas propriedades e são desativados enquanto as unidades estiverem aqui.",
+    "lore": "Uma terra amaldiçoada para suprimir poder massivo."
+  },
+  {
+    "id": "LOC-35",
+    "name": "Centro do Mundo",
+    "category": "Anomalias Mágicas",
+    "description": "Eixo temporal. Ao entrar, as unidades são teletransportadas imediatamente para o Último Local Oculto que foi revelado no jogo.",
+    "lore": "A jornada do Historiador começou aqui."
+  },
+  {
+    "id": "LOC-36",
+    "name": "Campos Sem Lua",
+    "category": "Anomalias Mágicas",
+    "description": "O Véu da Morte. Se tropas terminarem a rodada lá dentro nas Rodadas Múltipla de 10 (10, 20...), sofrem morte instantânea.",
+    "lore": "O reino dela. Todos vão parar lá algum dia. Inevitavelmente."
+  }
+]

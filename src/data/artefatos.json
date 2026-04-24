@@ -1,0 +1,902 @@
+
+[   {
+    "id": "ART-08",
+    "name": "Manoplas da Arena",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "2",
+    "description": "[Ativo]: A unidade ataca 2 vezes neste turno."
+  },
+  {
+    "id": "ART-21",
+    "name": "Arco Espectral",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "2",
+    "description": "[Passivo]: +1 Hex de Alcance (Distância). | [Ativo]: O próximo ataque à distância ignora 100% da Defesa."
+  },
+  {
+    "id": "ART-22",
+    "name": "Adaga Invisível",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Ativo]: O ataque torna-se Furtivo e causa +3 de Dano Fixo."
+  },
+  {
+    "id": "ART-26",
+    "name": "Martelo de Guerra Ymir",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Ativo]: O ataque Corpo a Corpo atinge 3 Hexágonos adjacentes de uma vez."
+  },
+  {
+    "id": "ART-32",
+    "name": "Katana da Névoa",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "2",
+    "description": "[Ativo]: Cria fumaça em 2 Hex. Todos os ataques na área viram Furtivos por 1 rodada."
+  },
+  {
+    "id": "ART-44",
+    "name": "Espada da Tempestade",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Ativo]: Lança a magia Raios Saltitantes (Grimório Elemental) sem gastar Mana."
+  },
+  {
+    "id": "ART-46",
+    "name": "Ferroada",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "2",
+    "description": "[Ativo]: Envenena o alvo (Ele sofre 1 de Dano Direto no início de suas próximas 3 rodadas)."
+  },
+  {
+    "id": "ART-52",
+    "name": "Martelo de Guerra (40kg)",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "1",
+    "description": "[Ativo]: Se o alvo estiver com 0 de DEF, ele morre instantaneamente (Hit Kill)."
+  },
+  {
+    "id": "ART-53",
+    "name": "Lança do Empalador",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo Automático]: Recupera HP igual ao dano que ultrapassou a DEF do alvo."
+  },
+  {
+    "id": "ART-57",
+    "name": "Machadinha Leal",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo]: Recupera 1 de durabilidade ao destruir/absorver 1 Ferramenta sua. |[Ativo]: Arma de arremesso. Causa 1 de Dano Fixo que ignora defesa."
+  },
+  {
+    "id": "ART-58",
+    "name": "Manoplas Explosivas",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo Automático]: Ao atacar, causa 1 de Dano Fixo a TODOS os inimigos adjacentes."
+  },
+  {
+    "id": "ART-60",
+    "name": "Lança Perfuradora (Céus)",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo Automático]: Se causar dano, o alvo perde o movimento pelas próximas 2 rodadas."
+  },
+  {
+    "id": "ART-71",
+    "name": "Espada Bastarda Flamejante",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo]: Ganha +2 de POD. | [Ativo]: Ignora permanentemente 1 ponto de DEF daquele inimigo."
+  },
+  {
+    "id": "ART-72",
+    "name": "Crossbow Tripla",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo]: +1 Hex de Alcance (Distância). | [Ativo]: Atira simultaneamente em 3 alvos diferentes no alcance."
+  },
+  {
+    "id": "ART-73",
+    "name": "Estrela da Manhã Maldita",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Ativo]: Inimigos atingidos ficam com -2 de DEF por 2 rodadas."
+  },
+  {
+    "id": "ART-74",
+    "name": "Cimitarras Invisíveis",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Ativo]: O ataque físico declarado ignora 100% da DEF do alvo."
+  },
+  {
+    "id": "ART-75",
+    "name": "Bastão do Rei Macaco",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Ativo]: O bastão estica. Adiciona seu POD atual como alcance em Hexágonos."
+  },
+  {
+    "id": "ART-76",
+    "name": "Espada da Luz",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo]: Imunidade a Ataque Furtivo. | [Ativo]: Inimigos num raio igual ao seu INT sofrem -2 de POD."
+  },
+  {
+    "id": "ART-77",
+    "name": "Arco Longínquo",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo Automático]: Pode atirar em qualquer lugar da Região. Dano = Diferença da DEF + A distância em Hex."
+  },
+  {
+    "id": "ART-78",
+    "name": "Escudo da Medusa",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Ativo]: Inimigos num raio de seu INT têm a AGI reduzida a 0."
+  },
+  {
+    "id": "ART-79",
+    "name": "Espada-Escudo",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo Automático]: Ganha um Contra-Ataque gratuito fora do turno ao ser atacado corpo a corpo."
+  },
+  {
+    "id": "ART-80",
+    "name": "Machado Sanguinário",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Passivo Automático]: Ao matar um inimigo, o portador cura +3 de Vida (HP)."
+  },
+  {
+    "id": "ART-96",
+    "name": "Lança do Destino",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Arma",
+    "uses": "3",
+    "description": "[Ativo]: Alterna forma. Ataque: Rola ataque com Vantagem 3. Defesa: Inimigo ataca com Desvantagem 3. Mudar gasta durabilidade."
+  },
+  {
+    "id": "ART-61",
+    "name": "Armadura dos Horrores",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "3",
+    "description": "[Ativo]: Inimigos adjacentes não podem usar feitiços/ataques baseados em INT contra você."
+  },
+  {
+    "id": "ART-62",
+    "name": "Armadura Meteórica Reforçada",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "2",
+    "description": "[Ativo]: Duplica o seu dado de Defesa (DEF) durante a próxima rodada."
+  },
+  {
+    "id": "ART-63",
+    "name": "Armadura Cavaleiro da Morte",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "3",
+    "description": "[Passivo]: Imunidade total a Efeitos Negativos. | [Ativo]: Inimigos adjacentes são proibidos de receber Cura ou Bênçãos por 5 rodadas."
+  },
+  {
+    "id": "ART-64",
+    "name": "Armadura Cavaleiro Carmesim",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "3",
+    "description": "[Passivo]: Ganha +3 HP Máximo. Ao ser curado, dobra a cura recebida (+2). | [Ativo]: Imunidade a ataques de 'Ignorar Defesa' por 1 rodada."
+  },
+  {
+    "id": "ART-65",
+    "name": "Armadura DragonSlayer",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "3",
+    "description": "[Passivo]: Imunidade a ataques de 'Ignorar Defesa'. | [Ativo]: Permite usar magia Repulsão (Arcana) sem gastar Mana."
+  },
+  {
+    "id": "ART-66",
+    "name": "Armadura Campeão Divino",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "3",
+    "description": "[Passivo]: Cura +1 HP sempre que matar um alvo. | [Ativo]: Imunidade total a Dano Físico por 1 rodada."
+  },
+  {
+    "id": "ART-67",
+    "name": "Armadura Mestre dos Magos",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "3",
+    "description": "[Passivo]: Recupera +1 Mana ao matar um alvo. | [Ativo]: Imunidade total a Magia por 1 rodada."
+  },
+  {
+    "id": "ART-68",
+    "name": "Conjunto Blasfemo",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "3",
+    "description": "[Passivo]: Imunidade a Maldições. |[Ativo Automático]: Se tentarem te amaldiçoar, o feitiço falha e você ganha +2 HP Máximo."
+  },
+  {
+    "id": "ART-69",
+    "name": "Conjunto da Vingança",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "1",
+    "description": "[Passivo]: Inimigos sofrem 2 de Dano Fixo ao te atacar corpo a corpo. | [Ao Morrer]: Explode. Causa dano igual ao seu HP Máximo em todos na área."
+  },
+  {
+    "id": "ART-70",
+    "name": "Armadura de Artemis",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Armadura",
+    "uses": "3",
+    "description": "[Passivo]: Suas Invocações/Bestas aliadas ganham +1 POD e +1 AGI."
+  },
+  {
+    "id": "ART-81",
+    "name": "Cajado Elemental",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Passivo]: Imunidade a Magias de Tier I. | [Ativo]: Invoca a unidade Elemental (Tier I) de graça, sem exaurir coletores."
+  },
+  {
+    "id": "ART-82",
+    "name": "Cajado de Obsidiana",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Ativo]: Teletransporta qualquer alvo (Aliado ou Inimigo) na visão para qualquer Hex livre da Região."
+  },
+  {
+    "id": "ART-83",
+    "name": "Cajado Cerimonial",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Ativo]: Permite conjurar qualquer Bênção (Magia Divina) sem gastar Mana."
+  },
+  {
+    "id": "ART-84",
+    "name": "Cajado de Mithril",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Passivo Automático]: Se o Campeão morrer, sua Mana restante fica salva no cajado. Outra unidade que pegá-lo pode usar essa Mana."
+  },
+  {
+    "id": "ART-85",
+    "name": "Cajado do Sol",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Passivo]: O Clima da Região é travado em 'Tempo Limpo'. | [Ativo]: Lança Bola de Fogo sem gastar Mana."
+  },
+  {
+    "id": "ART-86",
+    "name": "Cajado Rubro Cruel",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Passivo Automático]: Você soma o seu dado de INT e de POD para calcular o Dano de seus Ataques Físicos."
+  },
+  {
+    "id": "ART-87",
+    "name": "Cajado Dourado",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Passivo Automático]: Se atingir um inimigo não-campeão com ≤ 3 de Vida, ele vira Ouro (Gera 20 Pts de Esforço na hora)."
+  },
+  {
+    "id": "ART-88",
+    "name": "Cajado da Mãe Raiz",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Passivo]: O usuário ignora terreno. | [Ativo]: Prende o alvo no chão (Imobiliza) por 2 rodadas. Alcance global (toda a Região)."
+  },
+  {
+    "id": "ART-89",
+    "name": "Cajado da Corrupção",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "2",
+    "description": "[Passivo]: Imunidade a Efeitos Negativos. | [Ativo]: Ativa a Maldição Aura Lich de graça e sem penalidade para o portador."
+  },
+  {
+    "id": "ART-90",
+    "name": "Cajado do Imortal",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cajado",
+    "uses": "3",
+    "description": "[Ativo]: Permite gastar dados de Mana (reduzir a mana máxima) para curar a própria Vida (HP) 1 para 1."
+  },
+  {
+    "id": "ART-R01",
+    "name": "Cubo Infernal",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Prende um Campeão inimigo numa dimensão de bolso. Ele é removido do tabuleiro por 3 rodadas."
+  },
+  {
+    "id": "ART-R02",
+    "name": "Esfera do Caos",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Conjura qualquer feitiço da Escola de Maldições sem pagar Mana."
+  },
+  {
+    "id": "ART-R03",
+    "name": "Caixa da Fortuna",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "2",
+    "description": "Clona perfeitamente uma Ferramenta (Deck Base) que esteja no mapa."
+  },
+  {
+    "id": "ART-R04",
+    "name": "Capacete da Falha",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Reduz em -1 a durabilidade de TODAS as ferramentas/artefatos inimigos num raio de 2 Hex."
+  },
+  {
+    "id": "ART-R05",
+    "name": "Beacon de Atração",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Aciona o Spawn de Monstros em 2 Regiões adjacentes e força todos eles a marcharem na sua direção."
+  },
+  {
+    "id": "ART-R06",
+    "name": "Capacete Psiónico",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "2",
+    "description": "Permite que você ative remotamente e prematuramente uma Bomba do inventário de um adversário."
+  },
+  {
+    "id": "ART-R07",
+    "name": "Sino Abençoado",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "2",
+    "description": "Obriga inimigos na área a conjurarem Bênçãos antes de outras magias. Os benefícios vão para você (Dura 2 rodadas)."
+  },
+  {
+    "id": "ART-R09",
+    "name": "Pergaminho: Infama",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "O adversário alvo fica proibido de recrutar/comprar cartas no Mercado (Draft) por 2 rodadas."
+  },
+  {
+    "id": "ART-R10",
+    "name": "Bandeira do Herói Caído",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passiva] Concede +2 DEF a todas as suas tropas na Região."
+  },
+  {
+    "id": "ART-R11",
+    "name": "Caixa de Pandora",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Você saca imediatamente mais 2 Artefatos do deck de Artefatos de graça."
+  },
+  {
+    "id": "ART-R12",
+    "name": "Anel Rei dos Monstros",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Transforma a unidade permanentemente num Monstro aleatório (Perde status de Campeão, ganha stats da Besta)."
+  },
+  {
+    "id": "ART-R13",
+    "name": "Apocrypha",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Cobre a mente inimiga. O alvo fica proibido de usar Magias por 2 rodadas."
+  },
+  {
+    "id": "ART-R14",
+    "name": "Botas da Velocidade",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passivo] O seu dado de Agilidade (AGI) é Dobrado para Movimentação."
+  },
+  {
+    "id": "ART-R15",
+    "name": "Resistor Arcano",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passivo] Permite equipar +1 Artefato Extra (Não ocupa o slot principal do Campeão)."
+  },
+  {
+    "id": "ART-R16",
+    "name": "Bolsa do Viajante",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Estoura de riquezas. Você ganha instantaneamente 30 Pts de Esforço Logístico para compras e ativações."
+  },
+  {
+    "id": "ART-R17",
+    "name": "Roupa Doppelganger",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passivo] Ganha +2 AGI. / [Ativo] Torna-se etéreo e ignora o terreno na rodada."
+  },
+  {
+    "id": "ART-R18",
+    "name": "Espelho Divino",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "2",
+    "description": "Rebate e reflete 100% do dano ou efeito de qualquer ataque declarado contra você de volta ao remetente."
+  },
+  {
+    "id": "ART-R19",
+    "name": "Olho do Vidente",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "[Passivo] Imune a furtividade. / [Ativo] Gasta durabilidade para ignorar 100% da DEF no seu próximo ataque."
+  },
+  {
+    "id": "ART-R20",
+    "name": "Ampulheta Misteriosa",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Quebra o tempo. Um Jogador alvo perde completamente 1 Rodada (Pula a vez dele inteira)."
+  },
+  {
+    "id": "ART-R23",
+    "name": "Orbe do Mercador",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "2",
+    "description": "[Automático] Se você morrer, todo o seu inventário (Loot) é teleportado em segurança para sua Base Principal."
+  },
+  {
+    "id": "ART-R24",
+    "name": "Correntes Etéreas",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Prende 1 unidade alvo por 1 rodada. Ignora defesa. Alcance = Ao seu Intelecto."
+  },
+  {
+    "id": "ART-R25",
+    "name": "Orbe Elemental",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Conjura qualquer Magia Elemental Básica sem gastar Mana."
+  },
+  {
+    "id": "ART-R27",
+    "name": "Máscara do Falso Herói",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "O Campeão se transforma fisicamente em outro Campeão presente na região (copia a ficha) por 1 rodada."
+  },
+  {
+    "id": "ART-R28",
+    "name": "Vínculo da Alma",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "2",
+    "description": "Voto de Sangue: Quando você for sofrer dano, transfere 100% do dano para um aliado vinculado na mesa."
+  },
+  {
+    "id": "ART-R29",
+    "name": "Escudo Expansivo",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passivo] Concede +2 DEF a todos os aliados adjacentes a você."
+  },
+  {
+    "id": "ART-R30",
+    "name": "Colar do Panteão",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "[Passivo] Imune a Ignorar Defesa. / [Ativo Automático] Se o Campeão morrer, ele Ressuscita na hora."
+  },
+  {
+    "id": "ART-R31",
+    "name": "Colar Salva-Vidas",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "[Automático] Se for sofrer Dano Letal, cura você e te teletransporta instantaneamente para a sua Base."
+  },
+  {
+    "id": "ART-R33",
+    "name": "Capa da Guardiã",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passivo] Ignora Terreno. / [Ativo] Imunidade total a ataques à Distância por 2 rodadas."
+  },
+  {
+    "id": "ART-R34",
+    "name": "Escudo de Vento",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passivo] Imunidade a ataques à Distância. / [Ativo] Empurra violentamente todos os adjacentes em 3 Hex."
+  },
+  {
+    "id": "ART-R35",
+    "name": "A Primeira Moeda",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Permite instalar uma Estrutura/Construção no tabuleiro sem exaurir nenhum coletor (Custo Zero)."
+  },
+  {
+    "id": "ART-R36",
+    "name": "Cabeça do Senhor (Moscas)",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passivo] Imune a furtividade. /[Ativo] Aplica -2 INT em todos os inimigos adjacentes."
+  },
+  {
+    "id": "ART-R37",
+    "name": "Coroa de Salomão",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Rei majestoso: Ganha +1 INT adicional para CADA aliado em um hexágono adjacente a você."
+  },
+  {
+    "id": "ART-R38",
+    "name": "Jarro do Rei Macaco",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Passivo] Abduz e armazena até 3 tropas. / [Ativo] Libera as 3 de uma vez (Se você morrer/jarro quebrar, elas escapam)."
+  },
+  {
+    "id": "ART-R39",
+    "name": "Balança do Juiz",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Automático] Trava o Dano Máximo que você pode sofrer num único ataque para ficar sempre igual à sua DEF."
+  },
+  {
+    "id": "ART-R40",
+    "name": "Pergaminho: Espadas",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Chove lâminas na região. Aliados dão +1 Dano Fixo e ignoram armadura por 2 rodadas."
+  },
+  {
+    "id": "ART-R41",
+    "name": "Braço Magnético",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Puxa forçosamente uma unidade a até 3 Hex de distância para a sua adjacência."
+  },
+  {
+    "id": "ART-R42",
+    "name": "Livro em Branco",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "O portador copia imediatamente o efeito de qualquer Livro da lista de Ferramentas Base."
+  },
+  {
+    "id": "ART-R43",
+    "name": "Cinturão dos Gigantes",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Dobra fisicamente o seu dado de Poder (POD) por 1 rodada inteira."
+  },
+  {
+    "id": "ART-R45",
+    "name": "Cabeça dos Profundos",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Conjura a magia Arcano 'Ler Mentes' gratuitamente."
+  },
+  {
+    "id": "ART-R47",
+    "name": "Mapa do Shitzu",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Permite reposicionar instantaneamente TODAS as suas unidades aliadas na Região para onde quiser (dentro dela)."
+  },
+  {
+    "id": "ART-R48",
+    "name": "Escudo Blasfemo",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "[Automático] Se um ataque bater na sua defesa e não a ultrapassar, o atacante sofre a magia 'Desarmar' na hora."
+  },
+  {
+    "id": "ART-R49",
+    "name": "Lótus",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "O Alvo torna-se pacifista (encantado) e fica totalmente impedido de declarar ataques por 3 rodadas."
+  },
+  {
+    "id": "ART-R50",
+    "name": "Monóculo do Avaliador",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Aumenta em +1 a Durabilidade Máxima de uma outra ferramenta/artefato na mesa."
+  },
+  {
+    "id": "ART-R51",
+    "name": "O Mercador",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "Permite comprar qualquer Ferramenta do Deck Base instantaneamente e de graça."
+  },
+  {
+    "id": "ART-R54",
+    "name": "Capa Cósmica",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "2",
+    "description": "Permite conjurar a Magia de Invocação 'Portal' gratuitamente."
+  },
+  {
+    "id": "ART-R55",
+    "name": "Torre Balística",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "1",
+    "description": "Dispara a Magia Arcana 'Rajada de Mísseis' 3 vezes seguidas na mesma Região num único turno."
+  },
+  {
+    "id": "ART-R56",
+    "name": "Coroa do Rei Demônio",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "O preço do abismo está pago. Permite invocar demônios sem reter/gastar Mana."
+  },
+  {
+    "id": "ART-R59",
+    "name": "Quantum Codex",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Relíquia",
+    "uses": "3",
+    "description": "O saber proibido. Permite conjurar Magias de Tier IV e V sem gastar nenhum ponto de Mana."
+  },
+  {
+    "id": "ART-C91",
+    "name": "Esfera Mundus",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "1",
+    "description": "[Regra Alterada Global]: A Vida floresce de novo. Restaura a fauna, flora e apaga a Decadência de Escassez de toda a Região atual."
+  },
+  {
+    "id": "ART-C92",
+    "name": "Pergaminho do Construtor",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "1",
+    "description": "[Regra Alterada Global]: Super Estruturas. Todas as suas Construções na região têm o HP restaurado ao máximo e o limite de Vida Dobrado."
+  },
+  {
+    "id": "ART-C93",
+    "name": "Areia de Morfeu",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "1",
+    "description": "[Regra Alterada Global]: Alvo e adjacentes entram em Sono Profundo. Suas defesas são tratadas como 0 por 2 rodadas."
+  },
+  {
+    "id": "ART-C94",
+    "name": "Fruta Misteriosa",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "Consumível",
+    "description": "[Regra Alterada Global]: O usuário digere a fruta e absorve permanentemente qualquer Habilidade de uma carta que estiver em sua Mão."
+  },
+  {
+    "id": "ART-C95",
+    "name": "Braceletes da Destruição",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "1",
+    "description": "[Regra Alterada Global]: Expansão de Domínio: Permite lançar a Magia 'Terremoto' (Terra) ignorando o Custo de Mana."
+  },
+  {
+    "id": "ART-C97",
+    "name": "Estátua de Baruch",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "1",
+    "description": "[Regra Alterada Global]: Paz Mundial Absoluta. Trava o tabuleiro inteiro num Pacto de Paz. Nenhum Jogador pode declarar ataques aos outros por 5 rodadas inteiras."
+  },
+  {
+    "id": "ART-C98",
+    "name": "Estátua de Peter",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "1",
+    "description": "[Regra Alterada Global]: A Inquisição. Todos os Artefatos equipados (por todos os jogadores no mapa) são instantaneamente confiscados e banidos do jogo."
+  },
+  {
+    "id": "ART-C99",
+    "name": "O Livro da Vida",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "1",
+    "description": "[Regra Alterada Global]: Quebra o véu da morte. Ressuscita imediatamente uma unidade sua (traz a carta e os dados de volta à vida) no local desejado."
+  },
+  {
+    "id": "ART-C100",
+    "name": "DADOS CÓSMICOS",
+    "type": "Artefato",
+    "clan": "Neutro",
+    "toolType": "Cataclismo",
+    "uses": "3",
+    "description": "[Regra Alterada Global]: A aposta de Deus. Você declara um número de 2 a 12 em voz alta. Gasta sua rodada e joga 2d6 físicos. Se cair o número que você chamou, a partida encerra na hora e você é o Vencedor."
+  }
+]

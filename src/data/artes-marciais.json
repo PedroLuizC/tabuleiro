@@ -1,0 +1,42 @@
+[
+  {
+    "id": "AM-01", "name": "Passos do Vazio", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: AGI ≥ 7", "type": "Preparo", "description": "Movimento imperceptível. A unidade fica Invisível até declarar um ataque ou sofrer dano em área." }]
+  },
+  {
+    "id": "AM-02", "name": "Estocada", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: POD > DEF do Alvo", "type": "Ação", "description": "O golpe penetra o ponto cego. A Defesa do alvo é cortada pela metade (arredondado para baixo)." }]
+  },
+  {
+    "id": "AM-03", "name": "Desarmar", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: POD > POD do Alvo", "type": "Ação", "description": "Choque de força bruta. Se acertar, o alvo perde sua arma e fica proibido de usar Ataques Físicos por 1 rodada." }]
+  },
+  {
+    "id": "AM-04", "name": "Agarrar", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: POD ≥ 5", "type": "Preparo", "description": "Se um inimigo entrar em um hexágono adjacente, o agarrão engatilha: Ambos ficam Imobilizados (AGI 0)." }]
+  },
+  {
+    "id": "AM-05", "name": "Furtar", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: AGI ≥ 6 E INT ≥ 4", "type": "Ação", "description": "Mãos leves e mente rápida. O atacante rouba fisicamente 1 Ferramenta do inventário do alvo sem causar dano." }]
+  },
+  {
+    "id": "AM-06", "name": "Arrancada", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: Nenhum", "type": "Ação Livre", "description": "Esforço explosivo. O dado de Agilidade é Dobrado para o movimento, mas a unidade fica proibida de atacar." }]
+  },
+  {
+    "id": "AM-07", "name": "Mente de Aço", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: INT ≥ 5", "type": "Reação", "description": "Foco absoluto. Anula instantaneamente a próxima magia (de qualquer escola) lançada diretamente contra esta unidade." }]
+  },
+  {
+    "id": "AM-08", "name": "Cultivo Inabalável", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: INT ≥ 6", "type": "Passiva", "description": "Meditação contínua. No início do turno desta unidade, ela purifica e remove 1 Cicatriz, Maldição ou Debuff ativo sobre si mesma." }]
+  },
+  {
+    "id": "AM-09", "name": "Ira do Dragão", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: HP < 50%", "type": "Ação Livre", "description": "A dor vira arma. Conte os pontos de Vida perdidos. Adicione esse valor como bônus em um atributo à sua escolha neste turno." }]
+  },
+  {
+    "id": "AM-10", "name": "Corte Divisor", "type": "Arte Marcial", "clan": "Global",
+    "abilities": [{ "name": "Check: POD > POD do Alvo", "type": "Ação", "description": "Ataque em linha reta (alcance = POD atual). Se o alvo tiver um Poder menor que o seu, o dano ignora 100% da Defesa." }]
+  }
+]

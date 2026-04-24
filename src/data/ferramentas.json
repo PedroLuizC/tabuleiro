@@ -1,0 +1,570 @@
+
+[
+    {
+    "id": "FERR-01",
+    "name": "Mapa do Tesouro",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Instantâneo",
+    "uses": "1",
+    "description": "Ao comprar/achar, gire a carta. Compre 3 Cartas de Ferramenta imediatamente de graça."
+  },
+  {
+    "id": "FERR-02",
+    "name": "Kit de Extração (Inic.)",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "2",
+    "description": "Equipa num Coletor. Ele gera +1 de Esforço ao ser exausto."
+  },
+  {
+    "id": "FERR-03",
+    "name": "Kit de Extração (Prof.)",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "2",
+    "description": "Equipa num Coletor. Ele gera +2 de Esforço ao ser exausto."
+  },
+  {
+    "id": "FERR-04",
+    "name": "Kit de Extração (Mestre)",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "2",
+    "description": "Equipa num Coletor. Ele gera +3 de Esforço ao ser exausto."
+  },
+  {
+    "id": "FERR-05",
+    "name": "Kit de Extração (Divino)",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "2",
+    "description": "Equipa num Coletor. Ele gera +4 de Esforço ao ser exausto."
+  },
+  {
+    "id": "FERR-06",
+    "name": "Documento de Herança",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Permite baixar 1 Carta de Construção da sua mão no tabuleiro sem custo de exaustão."
+  },
+  {
+    "id": "FERR-12",
+    "name": "Kit de Acampamento",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Cria uma tenda no Hexágono. Ele conta como uma 'Base' (Cura +1 Vida por turno aos aliados na área) por 1d6 Rodadas."
+  },
+  {
+    "id": "FERR-48",
+    "name": "Kit Obra Reforçada",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Dobra a Vida Máxima (HP) de uma Construção aliada adjacente."
+  },
+  {
+    "id": "FERR-54",
+    "name": "Contrato de Empréstimo",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Permite pagar apenas a metade do custo para ativar a próxima Construção (arredonda para baixo)."
+  },
+  {
+    "id": "FERR-07",
+    "name": "Poção de Cura Pequena",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "3",
+    "description": "Cura 2 pontos de Vida (HP) do usuário ou adjacente."
+  },
+  {
+    "id": "FERR-08",
+    "name": "Poção de Cura Média",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "3",
+    "description": "Cura 4 pontos de Vida (HP) do usuário ou adjacente."
+  },
+  {
+    "id": "FERR-09",
+    "name": "Poção de Cura Grande",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "3",
+    "description": "Cura 6 pontos de Vida (HP) do usuário ou adjacente."
+  },
+  {
+    "id": "FERR-10",
+    "name": "Poção de Cura Divina",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Cura completamente a vida."
+  },
+  {
+    "id": "FERR-11",
+    "name": "Água Benta",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "3",
+    "description": "Remove 1d6 Maldições/Debuffs ativos do alvo imediatamente."
+  },
+  {
+    "id": "FERR-21",
+    "name": "Posto Médico Portátil",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Cura 2 HP e purifica 1 maldição de TODOS os aliados em hexágonos adjacentes."
+  },
+  {
+    "id": "FERR-30",
+    "name": "Kit Alquimista",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "3",
+    "description": "Aumenta o efeito base de qualquer Poção de Cura que você usar em +2."
+  },
+  {
+    "id": "FERR-31",
+    "name": "Kit Alquimista Prof.",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "2",
+    "description": "Aumenta o efeito base de poções em +4."
+  },
+  {
+    "id": "FERR-32",
+    "name": "Kit Alquimista Mestre",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "1",
+    "description": "Aumenta o efeito base de poções em +6."
+  },
+  {
+    "id": "FERR-47",
+    "name": "Colete Alquímico",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "Infinito",
+    "description": "Equipamento. Usar poções passa a ser uma Ação Livre (não gasta a Fase de Ação)."
+  },
+  {
+    "id": "FERR-63",
+    "name": "Poção da Pressa",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "A unidade bebe e ganha imediatamente um Turno Extra completo."
+  },
+  {
+    "id": "FERR-64",
+    "name": "Poção dos Gigantes",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "O usuário ganha fisicamente +1 Hex de Alcance em seus ataques corpo a corpo e +2 de POD."
+  },
+  {
+    "id": "FERR-22",
+    "name": "Pergaminho Mágico I",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Conjura 1 magia de Grimório de Tier I sem gastar Mana."
+  },
+  {
+    "id": "FERR-23",
+    "name": "Pergaminho Mágico II",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Conjura 1 magia de Grimório de Tier II sem gastar Mana."
+  },
+  {
+    "id": "FERR-24",
+    "name": "Pergaminho Mágico III",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Conjura 1 magia de Grimório de Tier III sem gastar Mana."
+  },
+  {
+    "id": "FERR-25",
+    "name": "Pergaminho Mágico IV",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Conjura 1 magia de Grimório de Tier IV sem gastar Mana."
+  },
+  {
+    "id": "FERR-26",
+    "name": "Pergaminho Mágico V",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Conjura 1 magia de Grimório de Tier V sem gastar Mana."
+  },
+  {
+    "id": "FERR-33",
+    "name": "Pergaminho Multiplicidade",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Épico. A unidade usuária torna-se instantaneamente uma [União], ganhando +1d6 em tudo, sem precisar agrupar 6 cartas."
+  },
+  {
+    "id": "FERR-34",
+    "name": "Livro Sagrado",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "Infinito",
+    "description": "O portador torna-se imune a qualquer Maldição."
+  },
+  {
+    "id": "FERR-51",
+    "name": "Obelisco Branco",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Crava um bloqueador no chão. Nenhuma magia pode ser conjurada na Região até o início do seu próximo turno."
+  },
+  {
+    "id": "FERR-52",
+    "name": "Apocrpha",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Dissipa imediatamente todos os Buffs e Debuffs (Efeitos Mágicos) de uma unidade alvo."
+  },
+  {
+    "id": "FERR-13",
+    "name": "Cruz Dourada",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Ativa a magia de uma Bênção Divina à sua escolha sem gastar Mana."
+  },
+  {
+    "id": "FERR-14",
+    "name": "Estátua da Deusa",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Ativa a magia de um Milagre Divino à sua escolha sem gastar Mana."
+  },
+  {
+    "id": "FERR-15",
+    "name": "Anel de Prata",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "Infinito",
+    "description": "O portador ganha +1 de Defesa (DEF)."
+  },
+  {
+    "id": "FERR-16",
+    "name": "Anel de Ouro",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "Infinito",
+    "description": "O portador ganha +1 de Intelecto (INT)."
+  },
+  {
+    "id": "FERR-17",
+    "name": "Anel de Ametista",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "Infinito",
+    "description": "O portador ganha +1 de Mana (Magia)."
+  },
+  {
+    "id": "FERR-18",
+    "name": "Anel de Rubi",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "Infinito",
+    "description": "O portador ganha +1 de Poder (POD)."
+  },
+  {
+    "id": "FERR-19",
+    "name": "Anel de Diamante",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "Infinito",
+    "description": "O portador ganha +1 em todos os atributos simultaneamente."
+  },
+  {
+    "id": "FERR-20",
+    "name": "Pedra de Teletransporte",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "A unidade usuária é enviada instantaneamente de volta para a sua Base Principal."
+  },
+  {
+    "id": "FERR-35",
+    "name": "Capa da Invisibilidade",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "Infinito",
+    "description": "A unidade fica Invisível até decidir realizar um ataque."
+  },
+  {
+    "id": "FERR-49",
+    "name": "Dados da Sorte",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Livre",
+    "uses": "3",
+    "description": "O jogador pode forçar a Rerolagem de qualquer rolagem sua (ataque/vantagem/eventos)."
+  },
+  {
+    "id": "FERR-36",
+    "name": "Bomba Padrão",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "3",
+    "description": "Explode num raio adjacente causando 1d6 de Dano Fixo (ignorando 100% da Defesa)."
+  },
+  {
+    "id": "FERR-37",
+    "name": "Bomba de Gelo",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Congela o chão. Inimigos na área de explosão perdem -2 de AGI."
+  },
+  {
+    "id": "FERR-38",
+    "name": "Bomba de Corrosão",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Derrete armaduras. Inimigos na área de explosão perdem -2 de DEF."
+  },
+  {
+    "id": "FERR-39",
+    "name": "Bomba Sonora",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Quebra o foco. Inimigos na área de explosão perdem -2 de INT."
+  },
+  {
+    "id": "FERR-40",
+    "name": "Bomba de Gás",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Asfixia. Inimigos na área de explosão perdem -2 de POD."
+  },
+  {
+    "id": "FERR-41",
+    "name": "Bomba Elétrica",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Frita sinapses. Inimigos na área perdem -2 de Mana."
+  },
+  {
+    "id": "FERR-42",
+    "name": "Bomba PEM",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Desativa/Destrói fisicamente 1 Ferramenta equipada por um alvo na área."
+  },
+  {
+    "id": "FERR-43",
+    "name": "Kit Engenheiro",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "1",
+    "description": "Adiciona +2 usos de durabilidade a qualquer Bomba equipada."
+  },
+  {
+    "id": "FERR-44",
+    "name": "Kit Engenheiro Prof.",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "1",
+    "description": "Adiciona +4 usos a qualquer Bomba."
+  },
+  {
+    "id": "FERR-45",
+    "name": "Kit Engenheiro Mestre",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "1",
+    "description": "Adiciona +6 usos a qualquer Bomba."
+  },
+  {
+    "id": "FERR-46",
+    "name": "Braço Lança-Granada",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Passivo",
+    "uses": "Infinito",
+    "description": "Permite arremessar qualquer Bomba com o dobro de alcance e como Ação Livre."
+  },
+  {
+    "id": "FERR-61",
+    "name": "Bomba de Fumaça",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Deixa você e todos os aliados no raio da explosão Invisíveis."
+  },
+  {
+    "id": "FERR-28",
+    "name": "Trombeta de Guerra",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Todos os aliados na Região recuperam instantaneamente seus pontos de Movimento."
+  },
+  {
+    "id": "FERR-29",
+    "name": "Incenso Pútrido",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Livre",
+    "uses": "1",
+    "description": "O usuário caminha pelo Bioma ignorado. Impede que Bestas/Monstros ataquem ou foquem nele por 1 turno."
+  },
+  {
+    "id": "FERR-50",
+    "name": "Campo de Força",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Instala um domo bloqueador num hexágono. O domo possui 20 HP e deve ser destruído antes de permitirem a travessia ou tiros por ele."
+  },
+  {
+    "id": "FERR-53",
+    "name": "Torre de Observação",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Monta um posto. Revela instantaneamente todas as unidades invisíveis num raio de 3 hexágonos e dá +1 Alcance de ataque a aliados na área."
+  },
+  {
+    "id": "FERR-55",
+    "name": "Bandeira Branca (Paz)",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Finca no chão. Nenhuma unidade (aliada, inimiga ou besta) pode atacar na Região até o seu próximo turno."
+  },
+  {
+    "id": "FERR-57",
+    "name": "Bandeira Vermelha",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Hino de sangue. Todas as unidades aliadas na Região ganham +2 de POD."
+  },
+  {
+    "id": "FERR-58",
+    "name": "Bandeira Azul",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Hino arcano. Todas as unidades aliadas na Região ganham +2 de INT."
+  },
+  {
+    "id": "FERR-62",
+    "name": "Bandeira Extra (Escudo)",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Hino de muralha. Todas as unidades aliadas na região ganham +2 de DEF."
+  },
+  {
+    "id": "FERR-65",
+    "name": "Pergaminho Antigo",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Permite ao jogador conjurar 1 'Magia Esquecida' de sua escolha sem custo."
+  },
+  {
+    "id": "FERR-66",
+    "name": "Centelha Divina",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Permite a um Campeão utilizar a habilidade extrema de um Artefato na mesa sem destruí-lo (sem pagar o custo final)."
+  },
+  {
+    "id": "FERR-67",
+    "name": "Mapa Lendário",
+    "type": "Ferramenta",
+    "clan": "Neutro",
+    "toolType": "Ação",
+    "uses": "1",
+    "description": "Dá ao jogador o direito de comprar/saquear 1 Artefato diretamente do Deck de Artefatos."
+  }
+]
